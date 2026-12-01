@@ -3,6 +3,10 @@
 AirDrop between an iPhone and a Linux laptop, using the laptop's built-in
 MediaTek MT7921 or MT7922 Wi-Fi. No USB adapter, no Apple ID.
 
+> **Maintenance mode.** I no longer use an iPhone, so I won't be adding new
+> features myself. I'm still happy to maintain it: bug reports and PRs are
+> welcome and will get looked at.
+
 ## Status
 
 | | Status |
